@@ -12,7 +12,7 @@ else:
 #If not equal → Not Palindrome.
 
 #--------------------------------------------------------------------------------------------------------------------------
-#check palindrome using string
+#check palindrome using Number
 
 num = int(input("Enter a number:"))
 original = num
